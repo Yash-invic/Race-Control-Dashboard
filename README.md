@@ -1,4 +1,4 @@
-# IITB Racing | Race Control Dashboard
+# Race Control Dashboard
 
 A responsive, high-density telemetry and race management dashboard designed for the Formula Student pit-wall. This application tracks live weekend sessions, driver standings, and constructor data.
 
