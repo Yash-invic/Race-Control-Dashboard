@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  /* Carbon Black Backgrounds */
+  --color-fs-dark: #050505;
+  --color-fs-card: #141414;
+
+  /* IITB Racing Red */
+  --color-fs-accent: #dc2626;
+
+  /* System Alerts */
+  --color-fs-warning: #facc15;
+  --color-fs-danger: #b91c1c;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+  --font-mono: "Fira Code", ui-monospace, "SFMono-Regular";
+}
+
+@layer base {
+  body {
+    background-color: var(--color-fs-dark);
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-fs-accent);
+    color: var(--color-fs-dark);
+  }
+}
