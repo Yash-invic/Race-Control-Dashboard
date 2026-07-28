@@ -1,21 +1,16 @@
 const DriverModal = ({ driver, onClose }) => {
-  // Guard Clause: If no driver is selected, render absolutely nothing to the DOM.
   if (!driver) return null;
 
   return (
-    // The Backdrop: Covers the entire screen, dimming everything else.
-    // z-50 ensures it sits on top of all other UI elements.
     <div
       className="fixed inset-0 bg-fs-dark/80 backdrop-blur-sm z-50 flex justify-center items-center p-4"
-      onClick={onClose} // Clicking the background closes the modal
+      onClick={onClose}
     >
-      {/* The Modal Card */}
       {/* e.stopPropagation() prevents clicks inside the card from triggering the background's onClose */}
       <div
         className="bg-fs-card border border-slate-600 rounded-sm w-full max-w-lg shadow-2xl overflow-hidden animate-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Header Section */}
         <div className="bg-slate-800 p-4 border-b border-slate-700 flex justify-between items-start">
           <div>
             <h2 className="text-2xl font-bold text-white uppercase tracking-wider">
@@ -59,7 +54,6 @@ const DriverModal = ({ driver, onClose }) => {
           </div>
         </div>
 
-        {/* Action Bar */}
         <div className="p-4 border-t border-slate-700 bg-slate-800/30 flex justify-end">
           <button
             onClick={onClose}

@@ -3,7 +3,6 @@ import Dashboard from './pages/Dashboard';
 function App() {
   return (
     <div className="min-h-screen bg-fs-dark text-slate-200">
-      {/* Top Navigation Bar */}
       <nav className="border-b border-fs-card bg-fs-dark p-4 shadow-sm">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <h1 className="text-xl font-bold tracking-wider text-fs-accent">
@@ -15,7 +14,6 @@ function App() {
         </div>
       </nav>
 
-      {/* Main Content Area */}
       <main className="max-w-7xl mx-auto p-4 mt-4">
         <Dashboard />
       </main>

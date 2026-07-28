@@ -38,7 +38,6 @@ const Dashboard = () => {
           <h2 className="text-2xl font-bold">Race Control</h2>
           <p className="text-sm text-slate-400 mt-1">Live weekend data & championship status</p>
         </div>
-        {/* Render the Countdown timer widget at the top */}
         <div className="w-full md:w-auto">
           <RaceCountdown sessions={sessionsData} />
         </div>

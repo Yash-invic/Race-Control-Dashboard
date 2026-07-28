@@ -9,12 +9,9 @@ const RaceCountdown = ({ sessions }) => {
 
     const now = new Date();
 
-    // 1. Try to find a session that exists in the future
     let upcoming = sessions.find(s => new Date(s.date_start) > now);
 
-    // 2. The Mock Fallback (Demonstration Mode)
-    // If all API data is historical, we artificially create a future date
-    // so the recruiters can see your timer functionality working.
+    // Since the api data is history, I am artificially creating a future date
     if (!upcoming) {
       upcoming = sessions[sessions.length - 1]; // Grab the latest available session
       const fakeFutureDate = new Date();
@@ -22,11 +19,9 @@ const RaceCountdown = ({ sessions }) => {
       upcoming = { ...upcoming, date_start: fakeFutureDate.toISOString() };
     }
 
-    // Set the dynamic title required
     setTargetSession(upcoming.session_name);
     const targetDate = new Date(upcoming.date_start);
 
-    // 3. The Countdown Loop
     const interval = setInterval(() => {
       const difference = targetDate - new Date();
 
@@ -43,7 +38,6 @@ const RaceCountdown = ({ sessions }) => {
       }
     }, 1000);
 
-    // Cleanup memory on unmount
     return () => clearInterval(interval);
   }, [sessions]);
 
@@ -53,7 +47,6 @@ const RaceCountdown = ({ sessions }) => {
         <h3 className="text-xs font-mono text-slate-400 uppercase tracking-widest">
           Remaining for <span className="text-fs-accent font-bold">[{targetSession}]</span>
         </h3>
-        {/* We updated the pulse indicator to use the new red accent color */}
         <span className="w-2 h-2 rounded-full bg-fs-accent animate-pulse shadow-[0_0_8px_rgba(220,38,38,0.8)]"></span>
       </div>
 

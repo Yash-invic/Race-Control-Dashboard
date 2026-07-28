@@ -1,14 +1,11 @@
-// We pass 'session' as a "prop" (property) so the component knows what data to display
 const SessionCard = ({ session }) => {
 
-  // Helper function to format the ISO date string into readable text
   const formatDate = (dateString) => {
     const options = { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' };
     return new Date(dateString).toLocaleDateString('en-US', options);
   };
 
   return (
-    // Flat design: Solid borders, no heavy shadows, distinct background
     <div className="bg-fs-card border border-slate-700 p-4 flex flex-col justify-between hover:border-fs-accent/50 transition-colors">
 
       <div className="flex justify-between items-start mb-4">
@@ -21,7 +18,6 @@ const SessionCard = ({ session }) => {
           </p>
         </div>
 
-        {/* Status Indicator */}
         <span className="px-2 py-1 text-[10px] font-mono bg-slate-800 text-slate-300 border border-slate-600 rounded-sm">
           YEAR: {session.year}
         </span>

@@ -5,7 +5,6 @@ const StandingsTable = ({ standings }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedDriver, setSelectedDriver] = useState(null);
 
-  // 1. Favorites State initialized from browser LocalStorage
   const [favorites, setFavorites] = useState(() => {
     try {
       const saved = localStorage.getItem('f1_favorites');
@@ -15,13 +14,12 @@ const StandingsTable = ({ standings }) => {
     }
   });
 
-  // Save to LocalStorage whenever favorites state changes
   useEffect(() => {
     localStorage.setItem('f1_favorites', JSON.stringify(favorites));
   }, [favorites]);
 
   const toggleFavorite = (e, driverId) => {
-    e.stopPropagation(); // Prevent opening the modal when clicking the star
+    e.stopPropagation();
     setFavorites(prev =>
       prev.includes(driverId) ? prev.filter(id => id !== driverId) : [...prev, driverId]
     );

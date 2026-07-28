@@ -1,14 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  /* Carbon Black Backgrounds */
   --color-fs-dark: #050505;
   --color-fs-card: #141414;
 
-  /* IITB Racing Red */
   --color-fs-accent: #dc2626;
 
-  /* System Alerts */
   --color-fs-warning: #facc15;
   --color-fs-danger: #b91c1c;
 
