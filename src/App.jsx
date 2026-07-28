@@ -9,7 +9,7 @@ function App() {
             IITB RACING <span className="text-white ml-2">| RACE CONTROL</span>
           </h1>
           <div className="text-xs font-mono px-2 py-1 bg-fs-card rounded text-fs-warning border border-fs-warning/30">
-            SYS: ONLINE
+            Sys: Online
           </div>
         </div>
       </nav>

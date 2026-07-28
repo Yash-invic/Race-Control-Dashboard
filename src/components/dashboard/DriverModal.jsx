@@ -34,22 +34,22 @@ const DriverModal = ({ driver, onClose }) => {
         {/* Data Grid Section */}
         <div className="p-6 grid grid-cols-2 gap-4 text-sm font-mono text-slate-300">
           <div className="bg-slate-800/50 p-3 rounded-sm border border-slate-700/50">
-            <span className="text-slate-500 block text-xs mb-1">NATIONALITY</span>
+            <span className="text-slate-500 block text-xs mb-1">Nationality</span>
             <span className="text-white text-lg">{driver.Driver.nationality}</span>
           </div>
 
           <div className="bg-slate-800/50 p-3 rounded-sm border border-slate-700/50">
-            <span className="text-slate-500 block text-xs mb-1">CHAMPIONSHIP POS</span>
+            <span className="text-slate-500 block text-xs mb-1">Championship pos.</span>
             <span className="text-white text-lg font-bold">P{driver.position}</span>
           </div>
 
           <div className="bg-slate-800/50 p-3 rounded-sm border border-slate-700/50">
-            <span className="text-slate-500 block text-xs mb-1">TOTAL POINTS</span>
+            <span className="text-slate-500 block text-xs mb-1">Total points</span>
             <span className="text-fs-accent text-lg font-bold">{driver.points}</span>
           </div>
 
           <div className="bg-slate-800/50 p-3 rounded-sm border border-slate-700/50">
-            <span className="text-slate-500 block text-xs mb-1">RACE WINS</span>
+            <span className="text-slate-500 block text-xs mb-1">Wins</span>
             <span className="text-white text-lg">{driver.wins}</span>
           </div>
         </div>
@@ -59,7 +59,7 @@ const DriverModal = ({ driver, onClose }) => {
             onClick={onClose}
             className="bg-fs-dark hover:bg-slate-800 border border-slate-600 text-white px-4 py-2 text-sm font-mono rounded-sm transition-colors"
           >
-            CLOSE TELEMETRY
+            Close Telemetry
           </button>
         </div>
       </div>

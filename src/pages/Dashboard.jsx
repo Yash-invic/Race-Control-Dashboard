@@ -12,7 +12,7 @@ const Dashboard = () => {
     return (
       <div className="flex items-center justify-center h-64">
          <div className="animate-pulse font-mono text-lg text-fs-accent bg-fs-card px-6 py-3 border border-fs-accent/20 rounded">
-           [ INITIALIZING DATA STREAMS... ]
+           [ Initializing... ]
          </div>
       </div>
     );
@@ -23,7 +23,7 @@ const Dashboard = () => {
       <div className="bg-fs-card border-l-4 border-fs-danger p-4 my-4 rounded">
         <h3 className="text-fs-danger font-bold uppercase tracking-wider">System Failure</h3>
         <p className="font-mono text-sm mt-1 text-slate-300">
-          ERR_CONNECTION: {sessionsError || standingsError}
+          Error Connecting: {sessionsError || standingsError}
         </p>
       </div>
     );

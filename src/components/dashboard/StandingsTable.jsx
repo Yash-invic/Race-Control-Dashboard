@@ -94,7 +94,7 @@ const StandingsTable = ({ standings }) => {
               ) : (
                 <tr>
                   <td colSpan="5" className="p-8 text-center text-slate-500 font-mono text-sm">
-                    NO TELEMETRY MATCHES FOUND
+                    No matches found
                   </td>
                 </tr>
               )}

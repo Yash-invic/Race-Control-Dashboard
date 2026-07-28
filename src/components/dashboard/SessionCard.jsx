@@ -19,17 +19,17 @@ const SessionCard = ({ session }) => {
         </div>
 
         <span className="px-2 py-1 text-[10px] font-mono bg-slate-800 text-slate-300 border border-slate-600 rounded-sm">
-          YEAR: {session.year}
+          Year: {session.year}
         </span>
       </div>
 
       <div className="space-y-2 mt-auto">
         <div className="flex justify-between text-xs font-mono border-b border-slate-700/50 pb-1">
-          <span className="text-slate-400">START</span>
+          <span className="text-slate-400">Start</span>
           <span className="text-slate-200">{formatDate(session.date_start)}</span>
         </div>
         <div className="flex justify-between text-xs font-mono">
-          <span className="text-slate-400">END</span>
+          <span className="text-slate-400">End</span>
           <span className="text-slate-200">{formatDate(session.date_end)}</span>
         </div>
       </div>
